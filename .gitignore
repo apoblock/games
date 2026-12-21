@@ -1,0 +1,14 @@
+# Build output
+dist/
+
+# Dependencies
+node_modules/
+
+# Temp clone/build folders used by npm run build
+.tmp/
+
+# Local / OS noise
+.DS_Store
+*.log
+.env
+.env.*

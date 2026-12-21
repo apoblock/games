@@ -1,0 +1,13 @@
+{
+  "name": "poblocki-family-games",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Pobłocki Family Games hub — Cloudflare Pages static site",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "preview": "npx --yes serve dist -l 4173"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

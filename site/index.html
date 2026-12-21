@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Pobłocki Family Games — retro arcade games for the whole family."
+    />
+    <title>Pobłocki Family Games</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Share+Tech+Mono&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <div class="atmosphere" aria-hidden="true">
+      <div class="scanlines"></div>
+      <div class="phosphor-glow"></div>
+      <div class="grid-floor"></div>
+    </div>
+
+    <header class="top-bar">
+      <a
+        class="home-link"
+        href="https://poblocki.family"
+        data-i18n="homeLink"
+        >← poblocki.family</a
+      >
+      <div class="lang-toggle" role="group" aria-label="Language">
+        <button type="button" class="lang-btn" data-lang="en" aria-pressed="true">
+          EN
+        </button>
+        <button type="button" class="lang-btn" data-lang="pl" aria-pressed="false">
+          PL
+        </button>
+      </div>
+    </header>
+
+    <main class="stage">
+      <section class="hero" aria-labelledby="brand">
+        <p class="insert-coin" data-i18n="insertCoin">INSERT COIN</p>
+        <h1 id="brand" class="brand">
+          <span class="brand-line" data-i18n="brandLine1">POBŁOCKI</span>
+          <span class="brand-line brand-line--accent" data-i18n="brandLine2"
+            >FAMILY GAMES</span
+          >
+        </h1>
+        <p class="tagline" data-i18n="tagline">
+          A small arcade of family remakes — pick a cabinet and play.
+        </p>
+      </section>
+
+      <section class="cabinet-row" aria-labelledby="games-heading">
+        <h2 id="games-heading" class="section-label" data-i18n="gamesHeading">
+          Choose a game
+        </h2>
+        <div id="games-grid" class="games-grid"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p data-i18n="footer">Built for the Pobłocki family · Hosted on Cloudflare Pages</p>
+    </footer>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
